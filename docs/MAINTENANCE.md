@@ -42,3 +42,7 @@ Review recorded: **2026-11-17**. This is a policy review date, not a claim that 
 Dependabot checks application/tool dependencies weekly and GitHub Actions monthly. Updates are reviewed in PRs and are not auto-merged. Monthly, review deferred PRs, runtime support, security advisories and the oldest open genuine defects. Record the tested version and run link before changing a compatibility boundary. Remove an ignore rule when its migration is approved; do not keep it silently forever. Security fixes may require raising a runtime floor rather than bypassing tests.
 
 A green CI badge describes that workflow's current result, not a security, accessibility or production-readiness certification. Framework and license badges identify tools/terms, not test results. Do not publish a static passing test-count badge without a dated run.
+
+## November 29, 2026 SDK review
+
+The S3 and SQS JavaScript SDKs are tested together at 3.1175.0. Unit reliability checks run before PostgreSQL/Moto integration and the Compose demonstration. The update does not introduce live AWS credentials or requests; the existing simulator boundary remains in place. Final hosted run evidence is linked from the maintenance PR.
