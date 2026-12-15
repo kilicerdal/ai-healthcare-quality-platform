@@ -3,7 +3,7 @@ name: AI Quality Validation
 on:
   push:
     branches:
-      - fix/platform-reliability-20261013
+      - main
   pull_request:
 
 jobs:
