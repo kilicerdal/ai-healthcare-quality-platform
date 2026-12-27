@@ -1,12 +1,16 @@
 # AI Healthcare Quality Automation Platform
 
 ![Node 24](https://img.shields.io/badge/Node-24-339933?logo=nodedotjs) ![Tests: Playwright](https://img.shields.io/badge/Tests-Playwright-2EAD33) [![MIT license](https://img.shields.io/github/license/kilicerdal/ai-healthcare-quality-platform)](LICENSE)
-
-**Review in five minutes:** [What to run, which failure to inspect, and what it proves](docs/REVIEWER_GUIDE.md) · [Evidence provenance](docs/EVIDENCE.md).
-
 [![Healthcare Quality Automation](https://github.com/kilicerdal/ai-healthcare-quality-platform/actions/workflows/playwright.yml/badge.svg)](https://github.com/kilicerdal/ai-healthcare-quality-platform/actions/workflows/playwright.yml)
 
-A Senior SDET portfolio project demonstrating API automation, database testing and event-driven integration. Default assertions and CI are deterministic; optional local AI suggests scenarios and explanations rather than defining business truth. Synthetic data and loopback demo services only; no production authentication or real AWS deployment.
+A healthcare claims integration lab testing API contracts, PostgreSQL persistence and simulated S3/SQS processing. Inspect acknowledgement failure, redelivery and conflicting payloads.
+
+**Review in five minutes:** [Reviewer journey](docs/REVIEWER_GUIDE.md) · [Setup and test commands](docs/REVIEWER_GUIDE.md#choose-a-path) · [Evidence and limitations](docs/EVIDENCE.md) · [Current main CI](https://github.com/kilicerdal/ai-healthcare-quality-platform/actions?query=branch%3Amain)
+
+> Synthetic data and locally simulated services; default assertions are deterministic, with no real AWS deployment or clinical decisions.
+
+[![Conceptual overview of ai-healthcare-quality-platform; not an execution screenshot](docs/assets/social-preview.png)](docs/REVIEWER_GUIDE.md)
+
 
 **Start here:** [75-second walkthrough](docs/media/walkthrough.webm?raw=true) · [Sample report](docs/samples/ai-validation-report.zip?raw=true) · [Engineering decisions](docs/ENGINEERING.md) · [Run locally](#one-command-demo-environment)
 
